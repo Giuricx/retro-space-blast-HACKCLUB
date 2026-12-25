@@ -1,8 +1,19 @@
 # Retro Space Blast 1999
 
-A small space-themed arcade game built using only HTML, CSS, and JavaScript. The 8-bit sound effects are generated directly within the browser.
+A small space arcade game built with HTML, CSS, and JavaScript. 
+You must shoot enemies while avoiding getting hit. The 8-bit sound effects are generated directly within the browser.
 
 ## How to Play
-- **A / D**: Move the spaceship left or right.
-- **SPACE**: Fire neon lasers.
-- **R**: Restart the game after a loss.
+- **A / D** → move the spaceship left and right
+- **SPACE** → shoot
+- **R** → restart the game after losing
+
+## Technologies Used
+- HTML5
+- JavaScript
+- Web Audio API for 8-bit sounds
+- CSS
+
+## Notes
+This is a simple game created for Hack Club. 
+I aimed for a 90s retro aesthetic.
